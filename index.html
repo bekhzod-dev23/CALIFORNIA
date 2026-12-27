@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="California — phones, laptops, tablets and watches. Shop our latest offers.">
+    <title>CALIFORNIA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Readex+Pro:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- ============ HEADER ============ -->
+    <header class="header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a href="#" class="nav__logo">
+                <img src="./img/logo.png" alt="California" width="170" height="21">
+            </a>
+
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu"
+                aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="#categories" class="nav__link">ALL PRODUCTS</a></li>
+                <li class="nav__dropdown">
+                    <button class="nav__link nav__dropdown-btn" type="button" aria-expanded="false"
+                        aria-controls="solutions-menu">
+                        SOLUTIONS
+                        <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true">
+                            <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" />
+                        </svg>
+                    </button>
+                    <ul class="nav__submenu" id="solutions-menu">
+                        <li><a href="#">For Home</a></li>
+                        <li><a href="#">For Business</a></li>
+                        <li><a href="#">For Education</a></li>
+                    </ul>
+                </li>
+                <li><a href="#" class="nav__link">ABOUT</a></li>
+                <li><a href="#" class="nav__link">SUPPORT</a></li>
+            </ul>
+
+            <div class="nav__icons">
+                <a href="#search" class="icon-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+                        <path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </a>
+                <a href="#" class="icon-btn" aria-label="Cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 4h2l2.4 11h11l2-8H6.2" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <circle cx="9" cy="20" r="1.5" fill="currentColor" />
+                        <circle cx="17" cy="20" r="1.5" fill="currentColor" />
+                    </svg>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ============ HERO ============ -->
+        <section class="hero container">
+            <div class="hero__content">
+                <h1 class="hero__title">The new phones are here take a look.</h1>
+                <p class="hero__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque in est
+                    dui, aliquam, tempor. Faucibus morbi turpis.</p>
+                <a href="#products" class="btn btn--outline">Explore</a>
+            </div>
+            <div class="hero__media">
+                <img src="./img/hero-phones.png" alt="Three new iPhones in sierra blue" width="647" height="550">
+            </div>
+        </section>
+
+        <!-- ============ CATEGORIES ============ -->
+        <section class="section container" id="categories">
+            <header class="section__head">
+                <h2 class="section__title">Shop our latest offers and categories</h2>
+                <p class="section__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque in
+                    est dui, aliquam, tempor. Faucibus morbi turpis. Lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit.</p>
+            </header>
+
+            <div class="categories">
+                <a href="#" class="category category--laptop">
+                    <div class="category__info">
+                        <p class="category__label">Laptops</p>
+                        <h3 class="category__title">True Laptop Solution</h3>
+                    </div>
+                    <img src="./img/category-laptop.png" alt="MacBook Pro laptop" width="500" height="377">
+                </a>
+
+                <a href="#" class="category category--watch">
+                    <img src="./img/category-watch.png" alt="Apple Watch leather band" width="381" height="270">
+                    <div class="category__info">
+                        <p class="category__label">Watch</p>
+                        <h3 class="category__title">Not just stylish</h3>
+                    </div>
+                </a>
+
+                <a href="#" class="category category--phone">
+                    <div class="category__info">
+                        <p class="category__label">Phones</p>
+                        <h3 class="category__title">Your day to day life</h3>
+                    </div>
+                    <img src="./img/category-phone.png" alt="Two iPhone 12 phones" width="296" height="367">
+                </a>
+
+                <a href="#" class="category category--tablet">
+                    <div class="category__info">
+                        <p class="category__label">Tablet</p>
+                        <h3 class="category__title">Empower your work</h3>
+                    </div>
+                    <img src="./img/category-tablet.png" alt="Hand holding an iPad mini" width="312" height="425">
+                </a>
+            </div>
+        </section>
+
+        <!-- ============ PRODUCTS ============ -->
+        <section class="section container" id="products">
+            <header class="section__head">
+                <h2 class="section__title">Save on our best-selling items.</h2>
+                <p class="section__text">Our new Limited Edition Winter Design BESPOKE 4-Door Flex™</p>
+            </header>
+
+            <div class="products">
+                <article class="product">
+                    <a href="#" class="product__media">
+                        <img src="./img/product-macbook-pro.png" alt="MacBook Pro 13" width="247" height="214"
+                            loading="lazy">
+                    </a>
+                    <h3 class="product__title"><a href="#">MacBook Pro 13</a></h3>
+                    <p class="product__text">Neque porro quisquam est qui dolorem ipsum quia dolor sit amet</p>
+                    <p class="product__price">$1,200.00 USD</p>
+                </article>
+
+                <article class="product">
+                    <a href="#" class="product__media">
+                        <img src="./img/product-galaxy-watch.png" alt="Smart Galaxy Watch 3" width="303"
+                            height="270" loading="lazy">
+                    </a>
+                    <h3 class="product__title"><a href="#">Smart Galaxy Watch 3</a></h3>
+                    <p class="product__text">Neque porro quisquam est qui dolorem ipsum quia dolor sit amet,
+                        consectetur, adipisci velit...</p>
+                    <p class="product__price">$199.00 USD</p>
+                </article>
+
+                <article class="product">
+                    <a href="#" class="product__media">
+                        <img src="./img/product-macbook-air.png" alt="MacBook Air M1" width="303" height="270"
+                            loading="lazy">
+                    </a>
+                    <h3 class="product__title"><a href="#">MacBook Air M1</a></h3>
+                    <p class="product__text">Neque porro quisquam est qui dolorem ipsum quia dolor sit amet,
+                        consectetur, adipisci velit...</p>
+                    <p class="product__price">$1,009.00 USD</p>
+                </article>
+
+                <article class="product">
+                    <a href="#" class="product__media">
+                        <img src="./img/product-ipad.png" alt="iPad" width="247" height="214" loading="lazy">
+                    </a>
+                    <h3 class="product__title"><a href="#">iPad</a></h3>
+                    <p class="product__text">Neque porro quisquam est qui dolorem ipsum quia dolor sit amet,
+                        consectetur, adipisci velit...</p>
+                    <p class="product__price">$610.00 USD</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ GADGETS ============ -->
+        <section class="section container">
+            <header class="section__head">
+                <h2 class="section__title">See the best around here</h2>
+                <p class="section__text">Our new Limited Edition Winter Design BESPOKE 4-Door Flex™</p>
+            </header>
+
+            <div class="gadgets">
+                <article class="gadget">
+                    <p class="gadget__label">Smart light bulb pack</p>
+                    <h3 class="gadget__title">Latest and greatest</h3>
+                    <a href="#" class="btn btn--outline">Explore</a>
+                    <img src="./img/gadget-watches.png" alt="Two Apple Watches with sport bands" width="259"
+                        height="250" loading="lazy">
+                </article>
+
+                <article class="gadget">
+                    <p class="gadget__label">Smart light bulb pack</p>
+                    <h3 class="gadget__title">Best selling</h3>
+                    <a href="#" class="btn btn--outline">Explore</a>
+                    <img src="./img/gadget-bundle.png" alt="Laptop, phones and a watch bundle" width="294"
+                        height="250" loading="lazy">
+                </article>
+
+                <article class="gadget">
+                    <p class="gadget__label">Smart light bulb pack</p>
+                    <h3 class="gadget__title">Every product</h3>
+                    <a href="#" class="btn btn--outline">Explore</a>
+                    <img src="./img/gadget-devices.png" alt="Laptop and smartphone" width="355" height="250"
+                        loading="lazy">
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ BLOG ============ -->
+        <section class="section container">
+            <header class="section__head">
+                <h2 class="section__title">Ideas and inspiration</h2>
+                <p class="section__text">Our new Limited Edition Winter Design BESPOKE 4-Door Flex™</p>
+            </header>
+
+            <div class="blog">
+                <img class="blog__img" src="./img/blog-magazine.png" alt="Open design magazine in hand"
+                    width="620" height="420" loading="lazy">
+                <ul class="blog__list">
+                    <li><a href="#">We Make It Easy To Find The Great Design Talent, Easier...</a></li>
+                    <li><a href="#">Road Design Handbook For The International Road...</a></li>
+                    <li><a href="#">The Best Kept Secrets About Creative People</a></li>
+                    <li><a href="#">We Make It Easy To Find The Great Design Talent, Easier...</a></li>
+                </ul>
+            </div>
+
+            <a href="#" class="link-arrow blog__more">
+                SEE ALL
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </a>
+        </section>
+
+        <!-- ============ SEARCH ============ -->
+        <section class="section container search" id="search">
+            <h2 class="section__title">Looking for anything else?</h2>
+
+            <form class="search__form" role="search" action="#">
+                <label for="search-input" class="visually-hidden">Search products</label>
+                <svg class="search__icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+                    <path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <input type="search" id="search-input" name="q" placeholder="Search keyword">
+            </form>
+
+            <ul class="tags" aria-label="Popular searches">
+                <li><a href="#" class="tag">iPhone</a></li>
+                <li><a href="#" class="tag">Charger</a></li>
+                <li><a href="#" class="tag">Gift</a></li>
+                <li><a href="#" class="tag">Google Pixel 3</a></li>
+                <li><a href="#" class="tag">Keyboard</a></li>
+                <li><a href="#" class="tag">13 Pro Max</a></li>
+                <li><a href="#" class="tag">iPhone 12</a></li>
+                <li><a href="#" class="tag">Laptop</a></li>
+                <li><a href="#" class="tag">Mobile</a></li>
+            </ul>
+        </section>
+
+        <!-- ============ NEWSLETTER ============ -->
+        <section class="container">
+            <div class="newsletter">
+                <h2 class="section__title">Never miss a thing</h2>
+                <p class="newsletter__text">Sign up for texts to be notified about our best offers on the perfect
+                    gifts.</p>
+                <img src="./img/gadget-bundle.png" alt="" width="294" height="250" loading="lazy">
+                <form class="newsletter__form" action="#">
+                    <label for="email-input" class="visually-hidden">Email address</label>
+                    <input type="email" id="email-input" name="email" placeholder="Your email" required>
+                    <button type="submit" class="btn btn--dark">Sign up</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <img src="./img/logo.png" alt="California" width="170" height="21">
+                    <p>Sign up for texts to be notified about our best offers on the perfect gifts.</p>
+                </div>
+
+                <nav class="footer__col" aria-label="Products">
+                    <h3 class="footer__title">All products</h3>
+                    <ul>
+                        <li><a href="#">Phones</a></li>
+                        <li><a href="#">Watch</a></li>
+                        <li><a href="#">Tablet</a></li>
+                        <li><a href="#">Laptops</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer__col" aria-label="Company">
+                    <h3 class="footer__title">Company</h3>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer__col" aria-label="Support">
+                    <h3 class="footer__title">Support</h3>
+                    <ul>
+                        <li><a href="#">Style Guide</a></li>
+                        <li><a href="#">Licensing</a></li>
+                        <li><a href="#">Change Log</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer__col" aria-label="Social media">
+                    <h3 class="footer__title">Follow Us</h3>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">YouTube</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="footer__bottom">
+                <a href="#" class="link-arrow"><strong>Made by:</strong> Azwedo
+                    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <a href="#" class="link-arrow"><strong>Powered by:</strong> Webflow
+                    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
